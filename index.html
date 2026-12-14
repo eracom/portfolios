@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Folio 30 — Catalogue de Templates Portfolios</title>
+    <meta
+      name="description"
+      content="Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et style, et liens OneDrive."
+    />
+    <meta property="og:title" content="Folio 30 — Catalogue de Templates Portfolios" />
+    <meta
+      property="og:description"
+      content="Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et style."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if (window.location.protocol === 'file:') {
+        window.location.replace('./site-html/index.html');
+      }
+      try {
+        if (localStorage.getItem('folio30-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F9F9F8] dark:bg-[#050505] text-[#141413] dark:text-[#F5F5F4] antialiased selection:bg-[#1D4ED8] selection:text-white">
+    <div id="root"></div>
+    <script src="./catalogue.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && root.childElementCount === 0 && window.location.pathname.indexOf('site-html') === -1) {
+          window.location.replace('./site-html/index.html');
+        }
+      }, 1500);
+    </script>
+  </body>
+</html>

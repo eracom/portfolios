@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="fr" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Folio 30 — Catalogue de Templates Portfolios</title>
+    <meta
+      name="description"
+      content="Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et style, et liens OneDrive."
+    />
+    <script>
+      try {
+        if (localStorage.getItem('folio30-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner page-pad">
+        <a href="#top" class="brand">Folio 30</a>
+
+        <div class="topbar-actions">
+          <a
+            id="onedrive-root"
+            href="https://onedrive.live.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-onedrive"
+          >
+            <span>Dossier OneDrive</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </a>
+
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn-icon"
+            aria-label="Passer en mode clair"
+            title="Passer en mode clair"
+          >
+            <svg id="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="page-pad">
+      <section class="hero">
+        <div class="hero-center reveal-hero">
+          <h1>Templates portfolio 2026.</h1>
+          <p class="hero-subtitle">
+            Explorez les modèles des binômes design et développement, filtrez par ambiance ou couleur et téléchargez chaque archive en Zip.
+          </p>
+        </div>
+      </section>
+
+      <section id="catalogue" class="catalog-section" aria-label="Filtres et catalogue des templates">
+        <div class="filter-box reveal-hero-delay">
+          <!-- Left: Colors -->
+          <div class="color-group" role="group" aria-label="Filtrer par couleur">
+            <button type="button" class="color-all active" data-color="toutes">Toutes</button>
+            <div class="swatch-row">
+              <button type="button" class="swatch-btn" data-color="clair" aria-label="Couleur : Clair" title="Clair">
+                <span class="swatch-white"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="sombre" aria-label="Couleur : Sombre" title="Sombre">
+                <span class="swatch-black"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="coloré" aria-label="Couleur : Coloré" title="Coloré">
+                <span class="swatch-multi">
+                  <span style="background:#2563EB"></span>
+                  <span style="background:#F59E0B"></span>
+                  <span style="background:#E11D48"></span>
+                  <span style="background:#10B981"></span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <span class="filter-divider" aria-hidden="true"></span>
+
+          <!-- Right: Style, Mot-clé, Search, Reset, Grid/List -->
+          <div class="controls-right">
+            <div class="dropdown" id="dropdown-style">
+              <button type="button" class="dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span><strong id="style-title">Style</strong><span id="style-selected" class="dropdown-value"></span></span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="dropdown-menu" role="listbox" hidden></ul>
+            </div>
+
+            <div class="dropdown" id="dropdown-keyword">
+              <button type="button" class="dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span><strong id="keyword-title">Mot-clé</strong><span id="keyword-selected" class="dropdown-value"></span></span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="dropdown-menu" role="listbox" hidden></ul>
+            </div>
+
+            <div class="search-wrap">
+              <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input id="search-input" type="search" placeholder="Rechercher…" aria-label="Rechercher un modèle" />
+            </div>
+
+            <button id="reset-filters" type="button" class="btn-icon btn-reset" title="Réinitialiser les filtres" aria-label="Réinitialiser les filtres" hidden>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            </button>
+
+            <div class="view-switch" role="group" aria-label="Mode d'affichage">
+              <button id="view-grid" type="button" class="view-btn active" title="Vue grille" aria-label="Vue grille">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              </button>
+              <button id="view-index" type="button" class="view-btn" title="Vue index" aria-label="Vue index">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="catalog-content" class="catalog-content"></div>
+      </section>
+
+      <section id="apropos" class="about-section reveal-scroll">
+        <div class="about-grid">
+          <h2>À propos du projet Folio 30</h2>
+          <p>
+            Cette vitrine présente 30 modèles de portfolios réalisés en binôme design et développement. Chaque projet est disponible en téléchargement direct au format Zip sur OneDrive.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner page-pad">
+        <span>Folio 30 · étudiant ERACOM</span>
+        <div class="footer-links">
+          <a href="#top">Haut de page</a>
+          <a id="footer-onedrive" href="https://onedrive.live.com/" target="_blank" rel="noopener noreferrer">Dossier OneDrive</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-card" id="modal-card">
+        <button id="modal-close" type="button" class="modal-close" aria-label="Fermer l'aperçu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+
+        <div class="modal-stage">
+          <div class="modal-preview" id="modal-preview"></div>
+          <div class="modal-toolbar">
+            <span id="modal-counter" class="modal-counter">01 / 30</span>
+            <div class="modal-modes">
+              <button id="mode-desktop" type="button" class="mode-btn active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span>Bureau</span>
+              </button>
+              <button id="mode-mobile" type="button" class="mode-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                <span>Mobile</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-details-wrap">
+          <div class="modal-details">
+            <div>
+              <p id="modal-eyebrow" class="modal-eyebrow"></p>
+              <h2 id="modal-title" class="modal-title"></h2>
+              <p id="modal-desc" class="modal-desc"></p>
+
+              <dl class="modal-meta-grid">
+                <div>
+                  <dt>Élève designer</dt>
+                  <dd id="modal-designer"></dd>
+                </div>
+                <div>
+                  <dt>Élève développeur</dt>
+                  <dd id="modal-developer"></dd>
+                </div>
+                <div>
+                  <dt>Année de création</dt>
+                  <dd id="modal-year"></dd>
+                </div>
+                <div>
+                  <dt>Collection</dt>
+                  <dd>ERACOM · Folio 30</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="modal-bottom">
+              <div class="modal-cta-stack">
+                <a id="modal-open-site" href="https://eracom.ch/" class="btn-open-site">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                  <span>Ouvrir le site</span>
+                </a>
+                <a id="modal-zip" href="#" target="_blank" rel="noopener noreferrer" class="btn-zip-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                  <span>Télécharger le Zip (OneDrive)</span>
+                </a>
+              </div>
+
+              <div class="modal-nav">
+                <button id="modal-prev" type="button" class="modal-nav-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                  <span>Précédent</span>
+                </button>
+                <button id="modal-next" type="button" class="modal-nav-btn">
+                  <span>Suivant</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../public/catalogue.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
