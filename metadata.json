@@ -1,5 +1,5 @@
 {
-  "name": "Folio 30 — Catalogue de Templates Portfolios",
+  "name": "Portfolios — Catalogue de Templates Portfolios",
   "description": "Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et ambiance, liens OneDrive et export JSON / HTML-CSS-JS.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
