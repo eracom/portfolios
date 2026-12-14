@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * FOLIO 30 — FICHIER DE DONNÉES DU CATALOGUE
+ * E-PORTFOLIOS — FICHIER DE DONNÉES DU CATALOGUE
  * ============================================================================
  * Modifiez librement ce fichier puis enregistrez : le site se met à jour
  * automatiquement (en double-cliquant sur index.html comme sur GitHub Pages).
@@ -21,7 +21,7 @@
  */
 window.FOLIO_CATALOG = {
   "collection": {
-    "title": "Folio 30 — Collection Étudiante",
+    "title": "E-portfolios — Collection Étudiante",
     "year": "2026",
     "onedriveRootUrl": "https://onedrive.live.com/?id=Folio30-Templates-2026&cid=ATELIERDESIGN"
   },

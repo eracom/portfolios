@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Folio 30 — Catalogue de Templates Portfolios</title>
+    <title>E-portfolios — Catalogue de Templates Portfolios</title>
     <meta
       name="description"
-      content="Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et style, et liens OneDrive."
+      content="Vitrine minimaliste OnePage présentant 30 modèles de portfolios étudiants avec filtrage par mots-clés, couleur et style."
     />
     <script>
       try {
@@ -26,23 +26,9 @@
   <body>
     <header class="topbar">
       <div class="topbar-inner page-pad">
-        <a href="#top" class="brand">Folio 30</a>
+        <a href="#top" class="brand">E-portfolios</a>
 
         <div class="topbar-actions">
-          <a
-            id="onedrive-root"
-            href="https://onedrive.live.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-onedrive"
-          >
-            <span>Dossier OneDrive</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 7h10v10" />
-              <path d="M7 17 17 7" />
-            </svg>
-          </a>
-
           <button
             id="theme-toggle"
             type="button"
@@ -72,9 +58,9 @@
     <main id="top" class="page-pad">
       <section class="hero">
         <div class="hero-center reveal-hero">
-          <h1>Templates portfolio 2026.</h1>
+          <h1>Templates portfolio.</h1>
           <p class="hero-subtitle">
-            Explorez les modèles des binômes design et développement, filtrez par ambiance ou couleur et téléchargez chaque archive en Zip.
+            Retrouvez ici les créations de vos binômes (graphistes et Interactive Media Designers), filtrables par ambiance, couleurs et style, et téléchargeables en&nbsp;un&nbsp;clic.
           </p>
         </div>
       </section>
@@ -111,7 +97,9 @@
                 <span><strong id="style-title">Style</strong><span id="style-selected" class="dropdown-value"></span></span>
                 <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </button>
-              <ul class="dropdown-menu" role="listbox" hidden></ul>
+              <div class="dropdown-menu-wrap" hidden>
+                <ul class="dropdown-menu" role="listbox"></ul>
+              </div>
             </div>
 
             <div class="dropdown" id="dropdown-keyword">
@@ -119,7 +107,9 @@
                 <span><strong id="keyword-title">Mot-clé</strong><span id="keyword-selected" class="dropdown-value"></span></span>
                 <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </button>
-              <ul class="dropdown-menu" role="listbox" hidden></ul>
+              <div class="dropdown-menu-wrap" hidden>
+                <ul class="dropdown-menu" role="listbox"></ul>
+              </div>
             </div>
 
             <div class="search-wrap">
@@ -150,9 +140,9 @@
 
       <section id="apropos" class="about-section reveal-scroll">
         <div class="about-grid">
-          <h2>À propos du projet Folio 30</h2>
+          <h2>À propos du projet E-portfolios</h2>
           <p>
-            Cette vitrine présente 30 modèles de portfolios réalisés en binôme design et développement. Chaque projet est disponible en téléchargement direct au format Zip sur OneDrive.
+            Cette vitrine présente 30 modèles de portfolios réalisés en binôme par des graphistes et Interactive Media Designers. Chaque projet est disponible en téléchargement direct au format Zip.
           </p>
         </div>
       </section>
@@ -160,11 +150,13 @@
 
     <footer class="footer">
       <div class="footer-inner page-pad">
-        <span>Folio 30 · étudiant ERACOM</span>
-        <div class="footer-links">
-          <a href="#top">Haut de page</a>
-          <a id="footer-onedrive" href="https://onedrive.live.com/" target="_blank" rel="noopener noreferrer">Dossier OneDrive</a>
-        </div>
+        <span>E-portfolios · étudiant ERACOM</span>
+        <a href="#top" class="btn-icon" aria-label="Haut de page" title="Haut de page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m5 12 7-7 7 7" />
+            <path d="M12 19V5" />
+          </svg>
+        </a>
       </div>
     </footer>
 
@@ -214,7 +206,7 @@
                 </div>
                 <div>
                   <dt>Collection</dt>
-                  <dd>ERACOM · Folio 30</dd>
+                  <dd>ERACOM · E-portfolios</dd>
                 </div>
               </dl>
             </div>

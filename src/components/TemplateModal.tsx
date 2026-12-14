@@ -167,7 +167,7 @@ export function TemplateModal({
                     Collection
                   </dt>
                   <dd className="mt-0.5 text-xs font-medium text-[#141413] dark:text-[#F5F5F4] sm:text-[13px]">
-                    ERACOM · Folio 30
+                    ERACOM · E-portfolios
                   </dd>
                 </div>
               </dl>
@@ -177,7 +177,7 @@ export function TemplateModal({
               <div className="flex flex-col gap-2">
                 <a
                   href={template.liveUrl || 'https://eracom.ch/'}
-                  className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl border border-[#E5E5E3] dark:border-[#27272A] bg-white dark:bg-[#141417] px-5 py-2.5 text-sm font-medium text-[#141413] dark:text-[#F5F5F4] transition-colors duration-150 hover:bg-[#F4F4F2] dark:hover:bg-[#1F1F23] whitespace-nowrap"
+                  className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl border border-[#E5E5E3] dark:border-[#27272A] bg-white dark:bg-[#141417] px-5 py-2.5 text-sm font-medium text-[#141413] dark:text-[#F5F5F4] transition-colors duration-150 hover:border-[#EB271C] hover:text-[#EB271C] dark:hover:border-[#EB271C] dark:hover:text-[#EB271C] whitespace-nowrap"
                 >
                   <Globe className="h-4 w-4" />
                   <span>Ouvrir le site</span>
@@ -187,7 +187,7 @@ export function TemplateModal({
                   href={template.zipUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1E40AF] whitespace-nowrap"
+                  className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-[#EB271C] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#C81E14] whitespace-nowrap"
                 >
                   <Download className="h-4 w-4" />
                   <span>Télécharger le Zip (OneDrive)</span>
@@ -199,7 +199,7 @@ export function TemplateModal({
                 <button
                   type="button"
                   onClick={onPrev}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-medium text-[#6B6B70] dark:text-[#A1A1AA] transition-colors hover:text-[#141413] dark:hover:text-[#F5F5F4] whitespace-nowrap shrink-0"
+                  className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-medium text-[#6B6B70] dark:text-[#A1A1AA] transition-colors hover:text-[#EB271C] dark:hover:text-[#EB271C] whitespace-nowrap shrink-0"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
                   <span>Précédent</span>
@@ -207,7 +207,7 @@ export function TemplateModal({
                 <button
                   type="button"
                   onClick={onNext}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-medium text-[#6B6B70] dark:text-[#A1A1AA] transition-colors hover:text-[#141413] dark:hover:text-[#F5F5F4] whitespace-nowrap shrink-0"
+                  className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-medium text-[#6B6B70] dark:text-[#A1A1AA] transition-colors hover:text-[#EB271C] dark:hover:text-[#EB271C] whitespace-nowrap shrink-0"
                 >
                   <span>Suivant</span>
                   <ArrowRight className="h-3.5 w-3.5" />

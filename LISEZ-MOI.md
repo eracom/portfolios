@@ -1,6 +1,6 @@
-# Folio 30 — Guide de gestion et de mise en ligne
+# E-portfolios — Guide de gestion et de mise en ligne
 
-Ce dossier contient l'ensemble du site **Folio 30**. Toutes les données (noms des modèles, étudiants, liens des sites, liens de téléchargement `.zip`, images, années) sont centralisées dans **un seul fichier facile à modifier** : `public/catalogue.js`.
+Ce dossier contient l'ensemble du site **E-portfolios**. Toutes les données (noms des modèles, étudiants, liens des sites, liens de téléchargement `.zip`, images, années) sont centralisées dans **un seul fichier facile à modifier** : `public/catalogue.js`.
 
 ---
 
@@ -23,17 +23,6 @@ Double-cliquez simplement sur **`index.html`** (ou sur **`site-html/index.html`*
 ## 3. Modifier les textes et les liens (`public/catalogue.js`)
 
 Ouvrez `public/catalogue.js` avec n'importe quel éditeur de texte (VS Code, Bloc-notes, TextEdit en mode texte brut, ou directement sur GitHub en cliquant sur le crayon **Edit**).
-
-### Modifier le lien du bouton « Dossier OneDrive » (en haut du site)
-En haut de `public/catalogue.js`, modifiez `onedriveRootUrl` :
-
-```js
-  "collection": {
-    "title": "Folio 30 — Collection Étudiante",
-    "year": "2026",
-    "onedriveRootUrl": "https://onedrive.live.com/VOTRE-LIEN-DOSSIER"
-  },
-```
 
 ### Modifier un template existant
 Chaque modèle ressemble à ce bloc :
@@ -99,7 +88,7 @@ Dépôt cible : `https://github.com/eracom/portfolios.git`
    git branch -M main
    git remote add origin https://github.com/eracom/portfolios.git
    git add .
-   git commit -m "Publication initiale Folio 30"
+   git commit -m "Publication initiale E-portfolios"
    git push -u origin main
    ```
    *(Vous pouvez aussi utiliser GitHub Desktop ou glisser les fichiers dans **Add file → Upload files** directement sur le dépôt GitHub.)*

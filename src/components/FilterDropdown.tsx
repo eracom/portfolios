@@ -52,7 +52,12 @@ export function FilterDropdown({
   const isDefault = value === defaultValue;
 
   return (
-    <div ref={containerRef} className="relative shrink-0">
+    <div
+      ref={containerRef}
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+      className="relative shrink-0"
+    >
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
@@ -60,8 +65,8 @@ export function FilterDropdown({
         aria-expanded={open}
         className={`inline-flex min-h-[38px] items-center justify-between gap-2 rounded-xl border px-3.5 py-1.5 text-xs transition-colors whitespace-nowrap ${
           isDefault
-            ? 'border-[#E5E5E3] dark:border-[#242428] bg-[#F9F9F8] dark:bg-[#111113] text-[#141413] dark:text-[#F5F5F4] hover:border-[#141413] dark:hover:border-[#52525B]'
-            : 'border-[#141413] dark:border-[#F5F5F4] bg-[#F9F9F8] dark:bg-[#111113] text-[#141413] dark:text-[#F5F5F4]'
+            ? 'border-[#E5E5E3] dark:border-[#242428] bg-white dark:bg-[#111113] text-[#141413] dark:text-[#F5F5F4] hover:border-[#EB271C] dark:hover:border-[#EB271C]'
+            : 'border-[#141413] dark:border-[#F5F5F4] bg-white dark:bg-[#111113] text-[#141413] dark:text-[#F5F5F4] hover:border-[#EB271C] dark:hover:border-[#EB271C]'
         }`}
       >
         <span>
@@ -81,59 +86,61 @@ export function FilterDropdown({
       </button>
 
       {open && (
-        <ul
-          role="listbox"
-          aria-label={title}
-          className="absolute left-0 sm:left-auto sm:right-0 z-30 mt-1.5 min-w-[164px] overflow-hidden rounded-xl border border-[#E5E5E3] dark:border-[#242428] bg-white dark:bg-[#111113] p-1 shadow-[0_8px_24px_-6px_rgba(0,0,0,0.12)] dark:shadow-[0_8px_24px_-6px_rgba(0,0,0,0.7)]"
-        >
-          <li>
-            <button
-              type="button"
-              role="option"
-              aria-selected={isDefault}
-              onClick={() => {
-                onChange(defaultValue);
-                setOpen(false);
-              }}
-              className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-xs font-semibold transition-colors ${
-                isDefault
-                  ? 'bg-[#F4F4F2] dark:bg-[#1C1C20] text-[#141413] dark:text-[#F5F5F4]'
-                  : 'text-[#141413] dark:text-[#F5F5F4] hover:bg-[#F9F9F8] dark:hover:bg-[#18181B]'
-              }`}
-            >
-              <span>{title}</span>
-            </button>
-          </li>
+        <div className="absolute left-0 sm:left-auto sm:right-0 top-full z-30 pt-1.5">
+          <ul
+            role="listbox"
+            aria-label={title}
+            className="min-w-[164px] overflow-hidden rounded-xl border border-[#E5E5E3] dark:border-[#242428] bg-white dark:bg-[#111113] p-1 shadow-[0_8px_24px_-6px_rgba(0,0,0,0.12)] dark:shadow-[0_8px_24px_-6px_rgba(0,0,0,0.7)]"
+          >
+            <li>
+              <button
+                type="button"
+                role="option"
+                aria-selected={isDefault}
+                onClick={() => {
+                  onChange(defaultValue);
+                  setOpen(false);
+                }}
+                className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-xs font-semibold transition-colors ${
+                  isDefault
+                    ? 'bg-[#F4F4F2] dark:bg-[#1C1C20] text-[#141413] dark:text-[#F5F5F4]'
+                    : 'text-[#141413] dark:text-[#F5F5F4] hover:bg-[#F9F9F8] dark:hover:bg-[#18181B]'
+                }`}
+              >
+                <span>{title}</span>
+              </button>
+            </li>
 
-          <li
-            aria-hidden="true"
-            className="my-1 border-t border-[#E5E5E3] dark:border-[#242428]"
-          />
+            <li
+              aria-hidden="true"
+              className="my-1 border-t border-[#E5E5E3] dark:border-[#242428]"
+            />
 
-          {options.map((opt) => {
-            const selected = value === opt.value;
-            return (
-              <li key={opt.value}>
-                <button
-                  type="button"
-                  role="option"
-                  aria-selected={selected}
-                  onClick={() => {
-                    onChange(opt.value);
-                    setOpen(false);
-                  }}
-                  className={`flex w-full items-center justify-between rounded-lg px-3 py-1.5 text-left text-xs font-normal transition-colors ${
-                    selected
-                      ? 'bg-[#F4F4F2] dark:bg-[#1C1C20] text-[#1D4ED8] dark:text-[#60A5FA]'
-                      : 'text-[#52525B] dark:text-[#A1A1AA] hover:bg-[#F9F9F8] dark:hover:bg-[#18181B] hover:text-[#141413] dark:hover:text-[#F5F5F4]'
-                  }`}
-                >
-                  <span>{opt.label}</span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+            {options.map((opt) => {
+              const selected = value === opt.value;
+              return (
+                <li key={opt.value}>
+                  <button
+                    type="button"
+                    role="option"
+                    aria-selected={selected}
+                    onClick={() => {
+                      onChange(opt.value);
+                      setOpen(false);
+                    }}
+                    className={`flex w-full items-center justify-between rounded-lg px-3 py-1.5 text-left text-xs font-normal transition-colors ${
+                      selected
+                        ? 'bg-[#F4F4F2] dark:bg-[#1C1C20] text-[#EB271C] dark:text-[#EB271C] font-medium'
+                        : 'text-[#52525B] dark:text-[#A1A1AA] hover:bg-[#F9F9F8] dark:hover:bg-[#18181B] hover:text-[#141413] dark:hover:text-[#F5F5F4]'
+                    }`}
+                  >
+                    <span>{opt.label}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       )}
     </div>
   );

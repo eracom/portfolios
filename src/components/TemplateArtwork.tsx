@@ -90,7 +90,7 @@ function renderMiniComposition(
   mutedText: string,
   blockBg: string
 ) {
-  const accent = template.accentHex || '#1D4ED8';
+  const accent = template.accentHex || '#EB271C';
 
   switch (template.style) {
     case 'techno':

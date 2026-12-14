@@ -1,4 +1,4 @@
-name: Publier Folio 30 sur GitHub Pages
+name: Publier E-portfolios sur GitHub Pages
 
 on:
   push:
