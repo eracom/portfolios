@@ -697,7 +697,7 @@ window.FOLIO_CATALOG = {
       "image": "/images/Portfolio_Elio.png",
       "accentHex": "#141413",
       "layoutVariant": "swiss-grid",
-      "liveUrl": "https://exemple.framer.website/",
+      "liveUrl": "https://eracom-pedagogique.ch/ID/wp/02/",
       "zipUrl": "https://onedrive.live.com/download?resid=...",
       "description": "Rouge, mille-pattes"
     }
