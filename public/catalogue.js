@@ -684,6 +684,22 @@ window.FOLIO_CATALOG = {
       "liveUrl": "https://eracom.ch/",
       "zipUrl": "https://onedrive.live.com/download?resid=FOLIO30_30_ZERO_POIDS.zip",
       "description": "Le manifeste minimaliste absolu : typographie pure, grilles fluides et chargement instantané."
+    },
+        {
+      "id": "31",
+      "title": "Portfolio Elio",
+      "designer": "Elio",
+      "developer": "Maxime Buchmann",
+      "color": "sombre",
+      "style": "minimaliste",
+      "year": "2026",
+      "keywords": ["grille suisse", "architecture", "typographie"],
+      "image": "/images/Portfolio_Elio.png",
+      "accentHex": "#141413",
+      "layoutVariant": "swiss-grid",
+      "liveUrl": "https://exemple.framer.website/",
+      "zipUrl": "https://onedrive.live.com/download?resid=...",
+      "description": "Rouge, mille-pattes"
     }
   ]
 };
