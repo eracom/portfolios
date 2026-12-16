@@ -159,18 +159,18 @@ window.FOLIO_CATALOG = {
     },
     {
       "id": "07",
-      "title": "Portfolio Elio",
+      "title": "Scolo",
       "designer": "Elio",
       "developer": "Maxime Buchmann",
       "color": "sombre",
-      "style": "minimaliste",
+      "style": "expressif",
       "year": "2026",
       "keywords": ["Maximalist", "Organique", "Dominant"],
       "image": "/images/Portfolio_Elio.png",
       "accentHex": "#141413",
       "layoutVariant": "swiss-grid",
       "liveUrl": "https://eracom-pedagogique.ch/ID/wp/02/",
-      "zipUrl": "https://onedrive.live.com/download?resid=...",
+      "zipUrl": "https://eduvaud-my.sharepoint.com/:u:/r/personal/pr51kln_eduvaud_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fpr51kln%5Feduvaud%5Fch%2FDocuments%2FFichiers%20%C3%A0%20partager%2FTravaux%2FPortfolio%20Factory%2FPortfolio%5FScolo%2Ezip&parent=%2Fpersonal%2Fpr51kln%5Feduvaud%5Fch%2FDocuments%2FFichiers%20%C3%A0%20partager%2FTravaux%2FPortfolio%20Factory&share=cQqZKPpmz69vQ5%2D8hBXq5osdEgUDi7PQpFcknTaeXL2HEYsNDQ",
       "description": "Rouge, mille-pattes"
     }
   ]
