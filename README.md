@@ -78,30 +78,7 @@ Chaque modèle ressemble à ce bloc :
 
 ---
 
-## 5. Mettre le site en ligne sur GitHub (`eracom/portfolios`)
-
-Dépôt cible : `https://github.com/eracom/portfolios.git`
-
-1. Téléchargez le dossier complet du projet sur votre ordinateur et ouvrez un terminal dans ce dossier, puis envoyez les fichiers sur la branche `main` :
-   ```bash
-   git init
-   git branch -M main
-   git remote add origin https://github.com/eracom/portfolios.git
-   git add .
-   git commit -m "Publication initiale E-portfolios"
-   git push -u origin main
-   ```
-   *(Vous pouvez aussi utiliser GitHub Desktop ou glisser les fichiers dans **Add file → Upload files** directement sur le dépôt GitHub.)*
-2. Sur GitHub (`eracom/portfolios`), allez dans **Settings** → **Pages**.
-3. Dans la section **Build and deployment → Source**, sélectionnez **GitHub Actions**.
-4. GitHub lance automatiquement la publication grâce au fichier `.github/workflows/deploy.yml` (environ 1 minute). Votre site est ensuite accessible à l'adresse :
-   `https://eracom.github.io/portfolios/`
-
-Par la suite, **chaque modification enregistrée sur `public/catalogue.js`** déclenchera automatiquement la mise à jour du site en ligne.
-
----
-
-## 6. Poids et performance
+## 5. Poids et performance
 
 - Les images incluses ont déjà été compressées en JPEG progressif haute netteté (**~816 Ko au total** pour l'ensemble des visuels).
 - Pour garder un chargement rapide lorsque vous ajoutez vos propres captures d'écran dans `public/images/`, exportez-les en **1280 × 720 px** (ratio 16:9) au format **JPG (qualité 80 %)** ou **WebP** (~100 à 180 Ko par image).
