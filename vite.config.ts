@@ -20,18 +20,30 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
+          const distDir = path.resolve(import.meta.dirname, 'dist');
+          const srcAssets = path.resolve(import.meta.dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          }
+          // Ancienne adresse (/portfolios/site-html/index.html) : on redirige
+          // vers la racine du site pour ne pas casser les liens existants.
+          if (fs.existsSync(distDir)) {
+            const legacyDir = path.resolve(distDir, 'site-html');
+            fs.mkdirSync(legacyDir, {recursive: true});
+            fs.writeFileSync(
+              path.resolve(legacyDir, 'index.html'),
+              '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../">' +
+                '<link rel="canonical" href="../"><script>location.replace("../")</script>' +
+                '<a href="../">E-portfolios</a>\n',
+            );
           }
         },
       },
     ],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(import.meta.dirname, '.'),
       },
     },
     server: {
