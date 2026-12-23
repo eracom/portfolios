@@ -191,7 +191,7 @@ window.FOLIO_CATALOG = {
     },
     {
       "id": "09",
-      "title": "Montagnes",
+      "title": "Grey Cutie",
       "designer": "Bruna Sousa",
       "developer": "Melnichenko Illia",
       "color": "Pink",
